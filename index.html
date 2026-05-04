@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>邱郁文 — 員林市北區市民代表 ｜ 郁見未來，文暖北區</title>
+<meta name="description" content="邱郁文，台灣民眾黨提名員林市北區（第三選區）市民代表參選人。以房地產與營建專業背景，擔任市民與政府之間最透明、最有效的溝通橋樑。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#152724;
+  --ink-soft:#2e423f;
+  --paper:#f5ecd9;
+  --paper-warm:#ebdfc4;
+  --paper-deep:#e0d2b3;
+  --teal:#3d6c69;
+  --teal-deep:#1f4a47;
+  --teal-bright:#5d9590;
+  --celadon:#88b8b1;
+  --mint:#c3dcd6;
+  --honey:#c4853d;
+  --honey-deep:#9d6722;
+  --line:#1a2522;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Noto Sans TC',sans-serif;
+  font-weight:400;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+.serif{font-family:'Noto Serif TC','Cormorant Garamond',serif}
+
+body::before{
+  content:'';
+  position:fixed;inset:0;
+  pointer-events:none;
+  z-index:1000;
+  opacity:.04;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+}
+
+/* === NAV === */
+nav.topnav{
+  position:fixed;top:0;left:0;right:0;
+  z-index:100;
+  padding:18px 40px;
+  display:flex;justify-content:space-between;align-items:center;
+  background:rgba(245,236,217,.85);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(21,39,36,.08);
+}
+nav.topnav .brand{display:flex;align-items:baseline;gap:14px}
+nav.topnav .brand .num{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:24px;
+  color:var(--teal);
+  font-weight:500;
+}
+nav.topnav .brand .name{
+  font-family:'Noto Serif TC',serif;
+  font-weight:700;
+  font-size:18px;
+  letter-spacing:.05em;
+}
+nav.topnav ul{display:flex;gap:32px;list-style:none}
+nav.topnav ul a{
+  color:var(--ink);
+  text-decoration:none;
+  font-size:13px;
+  letter-spacing:.15em;
+  font-weight:500;
+  position:relative;
+  padding:6px 0;
+}
+nav.topnav ul a::after{
+  content:'';
+  position:absolute;left:0;bottom:0;
+  width:0;height:1px;
+  background:var(--teal);
+  transition:width .3s ease;
+}
+nav.topnav ul a:hover{color:var(--teal)}
+nav.topnav ul a:hover::after{width:100%}
+@media (max-width:768px){
+  nav.topnav{padding:14px 20px}
+  nav.topnav ul{display:none}
+}
+
+/* === HERO === */
+.hero{
+  min-height:100vh;
+  position:relative;
+  padding:120px 40px 80px;
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  gap:60px;
+  align-items:center;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(195,220,214,.4), transparent 55%),
+    radial-gradient(circle at 10% 90%, rgba(196,133,61,.08), transparent 50%),
+    var(--paper);
+  overflow:hidden;
+}
+.hero::before{
+  content:'03';
+  position:absolute;
+  right:-40px;bottom:-120px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:42vw;
+  font-weight:500;
+  color:var(--teal);
+  opacity:.06;
+  line-height:.8;
+  letter-spacing:-.05em;
+  pointer-events:none;
+}
+.hero-text{
+  position:relative;
+  z-index:2;
+  animation:fadeUp 1s .2s both;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:14px;
+  font-size:11px;
+  letter-spacing:.3em;
+  font-weight:500;
+  color:var(--teal);
+  margin-bottom:36px;
+  text-transform:uppercase;
+}
+.hero-eyebrow::before{content:'';width:32px;height:1px;background:var(--teal)}
+.hero h1{
+  font-family:'Noto Serif TC',serif;
+  font-weight:900;
+  font-size:clamp(48px,7.5vw,108px);
+  line-height:.95;
+  letter-spacing:-.02em;
+  color:var(--ink);
+  margin-bottom:8px;
+}
+.hero h1 .first{display:block;color:var(--teal-deep)}
+.hero h1 .second{
+  display:block;
+  font-style:italic;
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  color:var(--honey);
+  font-size:.85em;
+  margin-top:-.1em;
+}
+.hero-slogan{
+  margin-top:36px;
+  font-family:'Noto Serif TC',serif;
+  font-size:clamp(22px,2.4vw,32px);
+  font-weight:500;
+  color:var(--ink-soft);
+  line-height:1.4;
+  max-width:560px;
+}
+.hero-slogan .em{
+  display:inline-block;
+  position:relative;
+  font-weight:900;
+  color:var(--teal-deep);
+  padding:0 4px;
+}
+.hero-slogan .em::before{
+  content:'';
+  position:absolute;
+  inset:-4px -2px -2px -2px;
+  background:var(--mint);
+  z-index:-1;
+  opacity:.6;
+}
+.hero-slogan .sub{
+  display:block;
+  margin-top:24px;
+  font-family:'Noto Sans TC',sans-serif;
+  font-size:15px;
+  letter-spacing:.4em;
+  color:var(--teal);
+  font-weight:500;
+}
+.hero-meta{
+  margin-top:48px;
+  display:flex;
+  gap:48px;
+  flex-wrap:wrap;
+}
+.hero-meta .item{
+  border-left:2px solid var(--teal);
+  padding-left:16px;
+}
+.hero-meta .item .label{
+  font-size:11px;
+  letter-spacing:.25em;
+  color:var(--ink-soft);
+  margin-bottom:6px;
+  text-transform:uppercase;
+}
+.hero-meta .item .value{
+  font-family:'Noto Serif TC',serif;
+  font-weight:700;
+  font-size:18px;
+}
+.hero-cta{
+  margin-top:56px;
+  display:flex;gap:20px;flex-wrap:wrap;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:16px 32px;
+  font-size:14px;
+  letter-spacing:.15em;
+  font-weight:500;
+  text-decoration:none;
+  border:1px solid;
+  transition:all .3s;
+  cursor:pointer;
+}
+.btn-primary{
+  background:var(--teal);
+  color:var(--paper);
+  border-color:var(--teal);
+}
+.btn-primary:hover{
+  background:var(--teal-deep);
+  transform:translate(-2px,-2px);
+  box-shadow:6px 6px 0 var(--honey);
+}
+.btn-ghost{
+  background:transparent;
+  color:var(--ink);
+  border-color:var(--ink);
+}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+
+.hero-image-wrap{
+  position:relative;
+  z-index:2;
+  animation:fadeUp 1s .4s both;
+}
+.hero-image{
+  position:relative;
+  aspect-ratio:3/4;
+  overflow:hidden;
+  background:var(--ink);
+}
+.hero-image img{
+  width:100%;height:100%;
+  object-fit:cover;
+  object-position:center 25%;
+  filter:contrast(1.05) saturate(1.05);
+}
+.hero-image::after{
+  content:'';
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 60%,rgba(31,74,71,.4));
+  pointer-events:none;
+}
+.hero-image-tag{
+  position:absolute;
+  top:24px;left:-12px;
+  background:var(--honey);
+  color:var(--paper);
+  padding:8px 20px;
+  font-size:11px;
+  letter-spacing:.25em;
+  font-weight:700;
+  z-index:3;
+}
+.hero-image-frame{
+  position:absolute;
+  top:20px;left:20px;right:-20px;bottom:-20px;
+  border:1px solid var(--teal);
+  z-index:-1;
+}
+.hero-image-num{
+  position:absolute;
+  bottom:-30px;right:-10px;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:160px;
+  color:var(--teal);
+  font-weight:500;
+  line-height:.8;
+  z-index:3;
+}
+.hero-image-num small{
+  font-size:24px;
+  display:block;
+  letter-spacing:.3em;
+  font-style:normal;
+  color:var(--ink);
+  margin-top:8px;
+  font-family:'Noto Sans TC',sans-serif;
+  font-weight:500;
+}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:60px;padding-top:100px}
+  .hero-image-num{font-size:100px}
+  .hero::before{font-size:80vw}
+}
+
+/* === MARQUEE === */
+.marquee{
+  background:var(--ink);
+  color:var(--paper);
+  padding:18px 0;
+  overflow:hidden;
+  border-top:1px solid var(--teal);
+  border-bottom:1px solid var(--teal);
+}
+.marquee-track{
+  display:flex;
+  gap:60px;
+  animation:scroll 30s linear infinite;
+  white-space:nowrap;
+  font-family:'Noto Serif TC',serif;
+  font-size:18px;
+  letter-spacing:.2em;
+}
+.marquee-track span{display:inline-flex;align-items:center;gap:60px}
+.marquee-track .dot{color:var(--honey)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* === SECTION COMMON === */
+section{padding:120px 40px;position:relative}
+.container{max-width:1280px;margin:0 auto}
+.section-label{
+  display:flex;align-items:center;gap:16px;
+  font-size:11px;
+  letter-spacing:.3em;
+  font-weight:500;
+  color:var(--teal);
+  margin-bottom:24px;
+  text-transform:uppercase;
+}
+.section-label::before{content:'';width:48px;height:1px;background:var(--teal)}
+.section-label .num{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:18px;
+}
+.section-title{
+  font-family:'Noto Serif TC',serif;
+  font-weight:900;
+  font-size:clamp(36px,5vw,64px);
+  line-height:1.1;
+  letter-spacing:-.01em;
+  margin-bottom:48px;
+}
+.section-title .accent{
+  font-style:italic;
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  color:var(--honey);
+}
+
+/* === ABOUT === */
+.about{background:var(--paper-warm)}
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1.4fr;
+  gap:80px;
+  align-items:start;
+}
+.about-intro p{
+  font-family:'Noto Serif TC',serif;
+  font-size:18px;
+  line-height:1.9;
+  color:var(--ink-soft);
+  margin-bottom:24px;
+}
+.about-intro p:first-of-type::first-letter{
+  font-family:'Cormorant Garamond',serif;
+  font-size:80px;
+  font-weight:700;
+  float:left;
+  line-height:.85;
+  margin:8px 12px 0 -2px;
+  color:var(--teal);
+}
+.about-quote{
+  margin-top:48px;
+  padding:32px;
+  background:var(--paper);
+  border-left:4px solid var(--honey);
+  position:relative;
+}
+.about-quote::before{
+  content:'"';
+  position:absolute;
+  top:-20px;left:20px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:120px;
+  color:var(--teal);
+  line-height:1;
+  font-weight:700;
+}
+.about-quote p{
+  font-family:'Noto Serif TC',serif;
+  font-size:22px;
+  font-weight:500;
+  line-height:1.5;
+  padding-left:20px;
+  color:var(--ink);
+}
+.about-quote cite{
+  display:block;
+  margin-top:12px;
+  padding-left:20px;
+  font-style:normal;
+  font-size:13px;
+  letter-spacing:.2em;
+  color:var(--teal);
+}
+
+.about-stats{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:1px;
+  background:var(--ink);
+  border:1px solid var(--ink);
+}
+.stat{
+  background:var(--paper-warm);
+  padding:32px 28px;
+  position:relative;
+}
+.stat .num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:64px;
+  font-weight:500;
+  line-height:1;
+  color:var(--teal);
+  letter-spacing:-.02em;
+}
+.stat .num small{font-size:20px;color:var(--ink-soft);margin-left:4px}
+.stat .label{
+  font-size:13px;
+  letter-spacing:.15em;
+  color:var(--ink-soft);
+  margin-top:12px;
+  font-weight:500;
+}
+.bio-list{
+  margin-top:32px;
+  border-top:1px solid var(--ink);
+}
+.bio-list .row{
+  display:grid;
+  grid-template-columns:140px 1fr;
+  gap:24px;
+  padding:20px 0;
+  border-bottom:1px solid rgba(21,39,36,.15);
+  align-items:start;
+}
+.bio-list .row .key{
+  font-size:12px;
+  letter-spacing:.25em;
+  color:var(--teal);
+  font-weight:700;
+  text-transform:uppercase;
+  padding-top:4px;
+}
+.bio-list .row .val{
+  font-family:'Noto Serif TC',serif;
+  font-size:16px;
+  color:var(--ink);
+  line-height:1.7;
+}
+@media (max-width:900px){
+  .about-grid{grid-template-columns:1fr;gap:48px}
+}
+
+/* === VISION === */
+.vision{
+  background:var(--teal-deep);
+  color:var(--paper);
+  position:relative;
+  overflow:hidden;
+}
+.vision::before{
+  content:'';
+  position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(195,220,214,.18), transparent 40%),
+    radial-gradient(circle at 10% 90%, rgba(196,133,61,.12), transparent 40%);
+  pointer-events:none;
+}
+.vision .section-label{color:var(--mint)}
+.vision .section-label::before{background:var(--mint)}
+.vision .section-title{color:var(--paper)}
+.vision .section-title .accent{color:var(--mint)}
+.vision-lead{
+  max-width:760px;
+  font-family:'Noto Serif TC',serif;
+  font-size:22px;
+  line-height:1.7;
+  color:var(--mint);
+  margin-bottom:80px;
+}
+.vision-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:32px;
+  position:relative;
+  z-index:2;
+}
+.vision-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(195,220,214,.2);
+  padding:48px 36px;
+  position:relative;
+  transition:all .4s;
+}
+.vision-card:hover{
+  background:rgba(195,220,214,.08);
+  border-color:var(--mint);
+  transform:translateY(-6px);
+}
+.vision-card .num{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:48px;
+  color:var(--mint);
+  font-weight:500;
+  line-height:1;
+  margin-bottom:24px;
+}
+.vision-card h3{
+  font-family:'Noto Serif TC',serif;
+  font-size:26px;
+  font-weight:700;
+  color:var(--paper);
+  margin-bottom:16px;
+}
+.vision-card .sub{
+  font-size:13px;
+  letter-spacing:.2em;
+  color:var(--mint);
+  margin-bottom:24px;
+  font-weight:500;
+}
+.vision-card p{font-size:15px;line-height:1.8;color:var(--mint)}
+@media (max-width:900px){.vision-grid{grid-template-columns:1fr}}
+
+/* === SERVICE GALLERY === */
+.service{background:var(--paper)}
+.service-intro{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  margin-bottom:80px;
+  align-items:end;
+}
+.service-intro p{
+  font-family:'Noto Serif TC',serif;
+  font-size:18px;
+  line-height:1.9;
+  color:var(--ink-soft);
+}
+.service-gallery{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  gap:24px;
+}
+.service-item{
+  position:relative;
+  overflow:hidden;
+  background:var(--ink);
+  cursor:pointer;
+  transition:transform .4s;
+}
+.service-item:hover{transform:translateY(-4px)}
+.service-item img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .8s ease;
+}
+.service-item:hover img{transform:scale(1.05)}
+.service-item .overlay{
+  position:absolute;
+  bottom:0;left:0;right:0;
+  padding:32px 24px 24px;
+  background:linear-gradient(180deg,transparent,rgba(31,74,71,.95));
+  color:var(--paper);
+}
+.service-item .overlay .tag{
+  display:inline-block;
+  background:var(--honey);
+  color:var(--paper);
+  padding:4px 12px;
+  font-size:10px;
+  letter-spacing:.2em;
+  margin-bottom:12px;
+  font-weight:700;
+}
+.service-item .overlay h4{
+  font-family:'Noto Serif TC',serif;
+  font-size:20px;
+  font-weight:700;
+  line-height:1.4;
+  margin-bottom:6px;
+}
+.service-item .overlay p{
+  font-size:13px;
+  color:var(--mint);
+  line-height:1.5;
+}
+.service-item.full{grid-column:span 12;aspect-ratio:16/9}
+.service-item.large{grid-column:span 7;aspect-ratio:4/3}
+.service-item.medium{grid-column:span 5;aspect-ratio:4/3}
+.service-item.branding{grid-column:span 12;aspect-ratio:21/6}
+.service-item.branding img{object-position:center 40%}
+@media (max-width:900px){
+  .service-intro{grid-template-columns:1fr;gap:24px}
+  .service-item.large,.service-item.medium,.service-item.full,.service-item.branding{
+    grid-column:span 12;aspect-ratio:4/3;
+  }
+}
+
+/* === DISTRICT COVERAGE === */
+.district{
+  background:var(--paper-deep);
+  position:relative;
+  overflow:hidden;
+}
+.district::before{
+  content:'14';
+  position:absolute;
+  left:-30px;bottom:-100px;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:38vw;
+  color:var(--teal);
+  opacity:.05;
+  line-height:.8;
+  font-weight:500;
+  pointer-events:none;
+}
+.district-grid{
+  display:grid;
+  grid-template-columns:1fr 1.4fr;
+  gap:80px;
+  align-items:start;
+}
+.district-intro h2{
+  font-family:'Noto Serif TC',serif;
+  font-weight:900;
+  font-size:clamp(32px,4vw,52px);
+  line-height:1.15;
+  margin-bottom:24px;
+}
+.district-intro h2 .accent{
+  font-style:italic;
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  color:var(--honey);
+}
+.district-intro p{
+  font-family:'Noto Serif TC',serif;
+  font-size:17px;
+  line-height:1.85;
+  color:var(--ink-soft);
+  margin-bottom:24px;
+}
+.district-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  position:relative;
+  z-index:2;
+}
+.district-tag{
+  background:var(--paper);
+  border:1px solid var(--teal);
+  padding:14px 24px;
+  font-family:'Noto Serif TC',serif;
+  font-size:18px;
+  font-weight:700;
+  color:var(--teal-deep);
+  position:relative;
+  transition:all .3s;
+}
+.district-tag::before{
+  content:'';
+  position:absolute;
+  top:4px;left:4px;
+  width:6px;height:6px;
+  background:var(--honey);
+  border-radius:50%;
+}
+.district-tag:hover{
+  background:var(--teal);
+  color:var(--paper);
+  transform:translateY(-2px);
+}
+@media (max-width:900px){
+  .district-grid{grid-template-columns:1fr;gap:40px}
+}
+
+/* === POLICY === */
+.policy{
+  background:var(--paper-warm);
+  position:relative;
+}
+.policy-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:start;
+}
+.policy-list{list-style:none}
+.policy-list li{
+  padding:36px 0;
+  border-bottom:1px solid rgba(21,39,36,.15);
+  display:grid;
+  grid-template-columns:60px 1fr;
+  gap:24px;
+  align-items:start;
+  transition:padding .3s;
+}
+.policy-list li:hover{padding-left:12px}
+.policy-list li:first-child{border-top:1px solid var(--ink)}
+.policy-list .num{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:32px;
+  color:var(--teal);
+  font-weight:500;
+  line-height:1;
+}
+.policy-list h4{
+  font-family:'Noto Serif TC',serif;
+  font-size:22px;
+  font-weight:700;
+  margin-bottom:8px;
+}
+.policy-list p{
+  font-size:15px;
+  line-height:1.7;
+  color:var(--ink-soft);
+}
+.policy-side{
+  position:sticky;
+  top:120px;
+  background:var(--ink);
+  color:var(--paper);
+  padding:48px 40px;
+  position:relative;
+}
+.policy-side::after{
+  content:'';
+  position:absolute;
+  top:16px;left:16px;right:-16px;bottom:-16px;
+  border:1px solid var(--honey);
+  z-index:-1;
+}
+.policy-side .quote-mark{
+  font-family:'Cormorant Garamond',serif;
+  font-size:120px;
+  color:var(--honey);
+  line-height:.5;
+  font-weight:700;
+}
+.policy-side h3{
+  font-family:'Noto Serif TC',serif;
+  font-size:32px;
+  font-weight:700;
+  line-height:1.4;
+  margin:24px 0;
+}
+.policy-side p{color:var(--mint);font-size:15px;line-height:1.8}
+.policy-side .signature{
+  margin-top:40px;
+  padding-top:24px;
+  border-top:1px solid rgba(195,220,214,.3);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.policy-side .signature .name{
+  font-family:'Noto Serif TC',serif;
+  font-size:24px;
+  font-weight:700;
+}
+.policy-side .signature .title{
+  font-size:12px;
+  letter-spacing:.2em;
+  color:var(--mint);
+}
+@media (max-width:900px){
+  .policy-grid{grid-template-columns:1fr;gap:48px}
+  .policy-side{position:static}
+}
+
+/* === CTA === */
+.cta{
+  background:var(--ink);
+  color:var(--paper);
+  padding:140px 40px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.cta::before{
+  content:'03';
+  position:absolute;
+  left:50%;top:50%;
+  transform:translate(-50%,-50%);
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:60vw;
+  color:var(--teal);
+  opacity:.08;
+  line-height:1;
+  font-weight:500;
+  pointer-events:none;
+}
+.cta-content{position:relative;z-index:2;max-width:900px;margin:0 auto}
+.cta .label{
+  font-size:11px;
+  letter-spacing:.4em;
+  color:var(--honey);
+  margin-bottom:32px;
+  font-weight:500;
+}
+.cta h2{
+  font-family:'Noto Serif TC',serif;
+  font-size:clamp(40px,6vw,84px);
+  font-weight:900;
+  line-height:1.05;
+  margin-bottom:32px;
+  color:var(--paper);
+}
+.cta h2 .accent{
+  font-style:italic;
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  color:var(--mint);
+}
+.cta p{
+  font-family:'Noto Serif TC',serif;
+  font-size:20px;
+  color:var(--mint);
+  margin-bottom:48px;
+  line-height:1.7;
+}
+.ballot{
+  display:inline-block;
+  border:2px solid var(--paper);
+  padding:24px 48px;
+  margin-top:32px;
+  position:relative;
+}
+.ballot .ballot-label{
+  position:absolute;
+  top:-12px;left:50%;transform:translateX(-50%);
+  background:var(--ink);
+  padding:0 16px;
+  font-size:11px;
+  letter-spacing:.3em;
+  color:var(--honey);
+}
+.ballot-row{display:flex;align-items:center;gap:32px}
+.ballot-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:80px;
+  font-weight:700;
+  color:var(--mint);
+  line-height:1;
+}
+.ballot-info{text-align:left}
+.ballot-info .name{
+  font-family:'Noto Serif TC',serif;
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:4px;
+}
+.ballot-info .role{
+  font-size:13px;
+  letter-spacing:.2em;
+  color:var(--mint);
+}
+
+/* === FOOTER === */
+footer{
+  background:var(--teal-deep);
+  color:var(--mint);
+  padding:80px 40px 40px;
+}
+.foot-grid{
+  max-width:1280px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:60px;
+  margin-bottom:60px;
+}
+.foot-brand h3{
+  font-family:'Noto Serif TC',serif;
+  font-size:32px;
+  color:var(--paper);
+  margin-bottom:8px;
+}
+.foot-brand .slogan{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  color:var(--mint);
+  margin-bottom:24px;
+}
+.foot-brand p{font-size:14px;line-height:1.7}
+.foot-col h5{
+  font-size:11px;
+  letter-spacing:.3em;
+  color:var(--mint);
+  margin-bottom:20px;
+  font-weight:500;
+}
+.foot-col ul{list-style:none}
+.foot-col li{padding:8px 0;font-size:14px}
+.foot-col a{color:var(--mint);text-decoration:none;transition:color .2s}
+.foot-col a:hover{color:var(--paper)}
+.foot-bottom{
+  max-width:1280px;
+  margin:0 auto;
+  padding-top:32px;
+  border-top:1px solid rgba(195,220,214,.2);
+  display:flex;justify-content:space-between;
+  font-size:12px;
+  letter-spacing:.1em;
+  flex-wrap:wrap;gap:16px;
+}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr;gap:40px}}
+
+/* === ANIM === */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all .9s cubic-bezier(.2,.8,.2,1);
+}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="brand">
+    <span class="num">03</span>
+    <span class="name">邱郁文 ｜ CHIU YU-WEN</span>
+  </div>
+  <ul>
+    <li><a href="#about">認識郁文</a></li>
+    <li><a href="#vision">理念主張</a></li>
+    <li><a href="#service">行動足跡</a></li>
+    <li><a href="#district">服務里別</a></li>
+    <li><a href="#policy">政見規劃</a></li>
+    <li><a href="#cta">支持我們</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-eyebrow">2026 員林市北區市民代表 ｜ 第三選區</div>
+    <h1>
+      <span class="first">邱郁文</span>
+      <span class="second">Chiu Yu-Wen</span>
+    </h1>
+    <div class="hero-slogan">
+      <span class="em">郁</span>見未來，<span class="em">文</span>暖北區。
+      <span class="sub">傾 聽 民 意 ｜ 用 心 服 務 ｜ 守 護 家 園</span>
+    </div>
+    <div class="hero-meta">
+      <div class="item">
+        <div class="label">Party 政黨</div>
+        <div class="value">台灣民眾黨</div>
+      </div>
+      <div class="item">
+        <div class="label">District 選區</div>
+        <div class="value">員林市北區・第三選區</div>
+      </div>
+      <div class="item">
+        <div class="label">Profession 專業</div>
+        <div class="value">營建工程・都市計畫</div>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a href="#vision" class="btn btn-primary">了解政見 →</a>
+      <a href="#cta" class="btn btn-ghost">支持郁文</a>
+    </div>
+  </div>
+  <div class="hero-image-wrap">
+    <div class="hero-image">
+      <span class="hero-image-tag">2026 ELECTION</span>
+      <div class="hero-image-frame"></div>
+      <img src="images/hero.jpg" alt="邱郁文形象照">
+    </div>
+    <div class="hero-image-num">03<small>NO. THREE</small></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>郁見未來 <span class="dot">✦</span> 文暖北區 <span class="dot">✦</span> 民意優先 <span class="dot">✦</span> 專業監督 <span class="dot">✦</span> 永續員林 <span class="dot">✦</span> 服務看得見 ・ 找得到人 <span class="dot">✦</span></span>
+    <span>郁見未來 <span class="dot">✦</span> 文暖北區 <span class="dot">✦</span> 民意優先 <span class="dot">✦</span> 專業監督 <span class="dot">✦</span> 永續員林 <span class="dot">✦</span> 服務看得見 ・ 找得到人 <span class="dot">✦</span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-label"><span class="num">01.</span> About <span style="color:var(--ink-soft)">— 認識邱郁文</span></div>
+    <h2 class="section-title reveal">
+      從<span class="accent">土地專業</span>，<br>
+      到<span class="accent">社會關懷</span>。
+    </h2>
+
+    <div class="about-grid">
+      <div class="about-intro reveal">
+        <p>土生土長的彰化員林子弟，民國74年出生。永靖高工土木科畢業，朝陽科技大學營建工程系。長期從事房地產相關工作，因為工作的緣故，比一般人更頻繁地穿梭於員林的鄰里街巷，與基層百姓面對面。</p>
+        <p>曾任彰化縣議員張雪如服務處助理、台灣民眾黨秘書、快樂天堂基金會會計，現任海沃創意行銷副主任。多年志工服務參與快樂天堂基金會與台灣之心愛護動物協會（HOTAC），下鄉協助流浪犬貓絕育、推動弱勢關懷。</p>
+
+        <div class="about-quote">
+          <p>「唯有具備同理心的『專業者』<br>進入議事廳，才能真正解決民生痛點。」</p>
+          <cite>— 邱郁文</cite>
+        </div>
+      </div>
+
+      <div>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="num">41<small>歲</small></div>
+            <div class="label">壯年世代專業背景</div>
+          </div>
+          <div class="stat">
+            <div class="num">14<small>里</small></div>
+            <div class="label">員林北區服務涵蓋</div>
+          </div>
+          <div class="stat">
+            <div class="num">10<small>+</small></div>
+            <div class="label">年房地產與營建專業</div>
+          </div>
+          <div class="stat">
+            <div class="num">03</div>
+            <div class="label">員林市北區選區</div>
+          </div>
+        </div>
+
+        <div class="bio-list">
+          <div class="row">
+            <div class="key">學 歷</div>
+            <div class="val">朝陽科技大學 營建工程系<br>國立永靖高級工業職業學校 土木科</div>
+          </div>
+          <div class="row">
+            <div class="key">現 職</div>
+            <div class="val">海沃創意行銷 副主任<br>（民國 113.09 至今）</div>
+          </div>
+          <div class="row">
+            <div class="key">經 歷</div>
+            <div class="val">台灣民眾黨 秘書<br>彰化縣議員張雪如服務處 助理<br>財團法人快樂天堂基金會 會計</div>
+          </div>
+          <div class="row">
+            <div class="key">志 工</div>
+            <div class="val">財團法人快樂天堂基金會 ・ 弱勢關懷<br>台灣之心愛護動物協會（HOTAC）・ 動保宣導</div>
+          </div>
+          <div class="row">
+            <div class="key">家 庭</div>
+            <div class="val">已婚，新手爸爸<br>用對家庭的愛，守護員林這個大家庭</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="vision" id="vision">
+  <div class="container">
+    <div class="section-label"><span class="num">02.</span> Vision <span style="color:var(--mint)">— 核心理念</span></div>
+    <h2 class="section-title reveal">
+      民意優先，<br><span class="accent">專業監督</span>，永續員林。
+    </h2>
+    <p class="vision-lead reveal">
+      秉持台灣民眾黨「理性、務實、科學」的精神，<br>
+      把市民的聲音帶進議事廳，把專業的眼光帶進預算審查。
+    </p>
+
+    <div class="vision-grid">
+      <div class="vision-card reveal">
+        <div class="num">i.</div>
+        <div class="sub">LISTENING TO COMMUNITY</div>
+        <h3>傾聽基層</h3>
+        <p>成為市民與政府之間最暢通的橋樑，讓庶民的聲音不再被忽視。透過第一線接觸居民與產業需求，把鄰里街巷的真實心聲，帶到該被聽見的地方。</p>
+      </div>
+      <div class="vision-card reveal">
+        <div class="num">ii.</div>
+        <div class="sub">PROFESSIONAL OVERSIGHT</div>
+        <h3>專業監督</h3>
+        <p>運用不動產與城鄉發展的專業背景，嚴格監督市政建設預算，確保每一分公帑都花在刀口上。看得懂工程圖、看得懂預算書，才能真正監督。</p>
+      </div>
+      <div class="vision-card reveal">
+        <div class="num">iii.</div>
+        <div class="sub">WARM-HEARTED SERVICE</div>
+        <h3>暖心服務</h3>
+        <p>延續公益志工的精神，推動弱勢關懷、友善動物與環境永續，打造一個有溫度的員林。讓「文暖北區」不只是口號，而是日常。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE GALLERY -->
+<section class="service" id="service">
+  <div class="container">
+    <div class="section-label"><span class="num">03.</span> Action <span style="color:var(--ink-soft)">— 行動足跡</span></div>
+    <div class="service-intro">
+      <h2 class="section-title reveal" style="margin-bottom:0">
+        從<span class="accent">廟口</span>到<span class="accent">街口</span>，<br>
+        從<span class="accent">勞動者</span>到<span class="accent">弱勢者</span>。
+      </h2>
+      <p class="reveal">
+        參選不是選舉那一天才開始的事。在被提名之前，邱郁文已經以志工、議員助理、社團秘書的身份，走遍員林北區的大街小巷。這些紀錄，不是包裝出來的形象，而是平常的日子。
+      </p>
+    </div>
+
+    <div class="service-gallery">
+      <div class="service-item full reveal">
+        <img src="images/ko_street.jpg" alt="與柯文哲主席於員林大街小巷掃街拜票">
+        <div class="overlay">
+          <span class="tag">主席掃街 ・ 員林街頭</span>
+          <h4>與柯文哲主席走過員林的大街小巷</h4>
+          <p>與台灣民眾黨主席柯文哲、彰化縣議員張雪如、員林市代參選人們，一同走進員林街頭、向市民鞠躬問好。第三勢力的根，一里一里扎下去。</p>
+        </div>
+      </div>
+      <div class="service-item large reveal">
+        <img src="images/temple.jpg" alt="於福寧宮拜廟、與柯文哲主席共同參與">
+        <div class="overlay">
+          <span class="tag">在地連結 ・ 信仰文化</span>
+          <h4>福寧宮上香，地方文化的根</h4>
+          <p>陪同柯主席參拜員林福寧宮，向地方信仰致敬。員林的根，扎在每一座廟宇、每一場慶典裡。</p>
+        </div>
+      </div>
+      <div class="service-item medium reveal">
+        <img src="images/laborday.jpg" alt="勞動節宣傳，致敬每一位努力的人">
+        <div class="overlay">
+          <span class="tag">議題倡議 ・ 勞動權益</span>
+          <h4>勞動有回報，努力有尊嚴</h4>
+          <p>5月1日勞動節，致敬每一位在工作崗位上認真付出的人。因為有你，台灣才會更進步、生活才會更美好。</p>
+        </div>
+      </div>
+      <div class="service-item branding reveal">
+        <img src="images/branding.jpg" alt="邱郁文競選識別">
+        <div class="overlay">
+          <span class="tag">競選識別 ・ 北區團隊</span>
+          <h4>郁見未來・文暖北區</h4>
+          <p>傾聽民意 ｜ 用心服務 ｜ 守護家園 — 服務專線 0923-949-583</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DISTRICT COVERAGE -->
+<section class="district" id="district">
+  <div class="container">
+    <div class="section-label"><span class="num">04.</span> Coverage <span style="color:var(--ink-soft)">— 服務里別</span></div>
+    <div class="district-grid">
+      <div class="district-intro reveal">
+        <h2>員林北區 <span class="accent">14 里</span>，<br>每一里都是<span class="accent">家</span>。</h2>
+        <p>第三選區涵蓋員林市北區共 14 個里，是市區發展的核心地帶之一。從中正、中山到三和、三條，每一個里都有獨特的紋理與居民的故事。</p>
+        <p>邱郁文承諾：建立定期駐點與線上即時反映機制，快速處理鄰里疑難雜症，做到「<strong style="color:var(--teal-deep)">服務看得見、找得到人</strong>」。</p>
+      </div>
+      <div class="district-tags reveal">
+        <span class="district-tag">中正里</span>
+        <span class="district-tag">仁美里</span>
+        <span class="district-tag">新興里</span>
+        <span class="district-tag">和平里</span>
+        <span class="district-tag">光明里</span>
+        <span class="district-tag">中山里</span>
+        <span class="district-tag">三和里</span>
+        <span class="district-tag">三橋里</span>
+        <span class="district-tag">三愛里</span>
+        <span class="district-tag">三信里</span>
+        <span class="district-tag">三多里</span>
+        <span class="district-tag">忠孝里</span>
+        <span class="district-tag">三條里</span>
+        <span class="district-tag">仁愛里</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POLICY -->
+<section class="policy" id="policy">
+  <div class="container">
+    <div class="section-label"><span class="num">05.</span> Policy <span style="color:var(--ink-soft)">— 政見規劃</span></div>
+    <h2 class="section-title reveal">
+      打造<span class="accent">宜居北區</span>的<br>
+      五項具體承諾。
+    </h2>
+
+    <div class="policy-grid">
+      <ol class="policy-list">
+        <li class="reveal">
+          <div class="num">01</div>
+          <div>
+            <h4>居住品質提升</h4>
+            <p>關注北區道路平整、排水系統優化及公共空間活化，運用營建專業背景，從工程實務面提升市民居住安全。讓老社區的問題，有個懂工程的人來監督。</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="num">02</div>
+          <div>
+            <h4>基層需求即時反應</h4>
+            <p>建立定期駐點與線上即時反映機制，快速處理鄰里疑難雜症，做到「服務看得見、找得到人」。陳情不再石沉大海，每一通電話都會有回音。</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="num">03</div>
+          <div>
+            <h4>市政預算嚴格把關</h4>
+            <p>運用不動產、營建工程、都市計畫的專業背景，嚴格審查市政建設預算與工程發包流程，確保納稅錢花在刀口上，杜絕綁樁與蚊子工程。</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="num">04</div>
+          <div>
+            <h4>弱勢關懷與動物友善</h4>
+            <p>延續快樂天堂基金會、台灣之心愛護動物協會的志工經驗，推動弱勢家庭關懷、流浪動物絕育補助、友善動物公共空間，讓城市更有溫度。</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="num">05</div>
+          <div>
+            <h4>透明問政與公民對話</h4>
+            <p>落實民眾黨「公開透明」主張，質詢內容、預算審查紀錄、選民服務案件，定期公開揭露於社群與線上平台。讓市民代表的工作，被看見、被檢驗。</p>
+          </div>
+        </li>
+      </ol>
+
+      <aside class="policy-side reveal">
+        <div class="quote-mark">"</div>
+        <h3>把對土地的<br>了解，轉化為<br>服務鄉親的<br>行動力。</h3>
+        <p>「我自幼在員林生活、求學與工作，這片土地見證了我的成長。長期從事房地產相關工作，讓我比一般人更頻繁地穿梭於鄰里街巷。我決定挺身而出，將這份對土地的了解，轉化為服務鄉親的行動力。」</p>
+        <div class="signature">
+          <span class="name">邱郁文</span>
+          <span class="title">CANDIDATE 03</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="cta">
+  <div class="cta-content">
+    <div class="label">2026 員林市北區市民代表選舉</div>
+    <h2>
+      <span class="accent">郁見</span>未來，<br>
+      <span class="accent">文暖</span>北區。
+    </h2>
+    <p>
+      一張選票，讓員林北區擁有一位<br>
+      懂工程、會傾聽、肯彎腰的專業代表。
+    </p>
+
+    <div class="ballot">
+      <span class="ballot-label">YOUR BALLOT</span>
+      <div class="ballot-row">
+        <div class="ballot-num">03</div>
+        <div class="ballot-info">
+          <div class="name">邱 郁 文</div>
+          <div class="role">員林市北區市民代表 ・ 民眾黨提名</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <h3>邱郁文</h3>
+      <div class="slogan">Chiu Yu-Wen ・ Yuanlin District 03</div>
+      <p>2026年員林市北區（第三選區）市民代表參選人。<br>台灣民眾黨提名・專業背景：營建工程・都市計畫・社會福利。<br>以「民意優先、專業監督、永續員林」為核心理念。</p>
+    </div>
+    <div class="foot-col">
+      <h5>QUICK LINKS</h5>
+      <ul>
+        <li><a href="#about">認識郁文</a></li>
+        <li><a href="#vision">核心理念</a></li>
+        <li><a href="#service">行動足跡</a></li>
+        <li><a href="#district">服務里別</a></li>
+        <li><a href="#policy">政見規劃</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>CONTACT 聯繫</h5>
+      <ul>
+        <li>服務專線：0923-949-583</li>
+        <li>服務範圍：員林市北區・14 里</li>
+        <li>競選總部：員林市（待公告）</li>
+        <li>Facebook：邱郁文（待連結）</li>
+        <li>LINE 官方：（待連結）</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 邱郁文競選辦公室 ・ 台灣民眾黨員林市北區提名候選人</span>
+    <span>YUANLIN ・ DISTRICT 03 ・ 2026</span>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const id=a.getAttribute('href');
+    if(id.length>1){
+      const t=document.querySelector(id);
+      if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}
+    }
+  });
+});
+</script>
+
+</body>
+</html>
